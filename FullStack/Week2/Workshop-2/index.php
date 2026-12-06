@@ -3,7 +3,6 @@
 
 require_once 'functions.php';
 
-// Course information
 $featuredCourses = [
 
     [
@@ -84,16 +83,10 @@ $featuredCourses = [
 
 ];
 
-// Get beginner courses
 $beginnerCourses = getCoursesByLevel($featuredCourses, "Beginner");
-
-// Get course summaries
 $courseSummaries = getCourseSummaries($featuredCourses);
-
-// Calculate total study time
 $totalWeeks = getTotalWeeks($featuredCourses);
 
-// Loading the functions file again using require_once
 require_once 'functions.php';
 
 ?>
@@ -137,30 +130,22 @@ require_once 'functions.php';
                 about modern technology through our student learning
                 resource platform.
             </p>
-
             <a href="#course">Explore Courses</a>
+         </section>
 
-        </section>
-
-
-        <!-- All Featured Courses -->
 
         <section id="course">
 
             <h2>Our Learning Courses</h2>
-
             <p>Explore different courses and improve your technical skills.</p>
 
             <?php foreach ($featuredCourses as $course) { ?>
 
                 <article class="card">
-
                     <figure>
-
-                        <img src="<?php echo $course['image']; ?>"
+                     <img src="<?php echo $course['image']; ?>"
                              alt="<?php echo $course['alt']; ?>">
-
-                        <figcaption>
+                             <figcaption>
                             <?php echo $course['name']; ?>
                         </figcaption>
 
@@ -169,7 +154,6 @@ require_once 'functions.php';
                     <h3>
                         <?php echo $course['title']; ?>
                     </h3>
-
                     <p>
                         <?php echo $course['description']; ?>
                     </p>
@@ -188,15 +172,11 @@ require_once 'functions.php';
                     </p>
 
                     <h4>Topics Covered:</h4>
-
-                    <ul>
-
-                        <?php foreach ($course['topics'] as $topic) { ?>
-
-                            <li>
+                     <ul>
+                      <?php foreach ($course['topics'] as $topic) { ?>
+                        <li>
                                 <?php echo $topic; ?>
                             </li>
-
                         <?php } ?>
 
                     </ul>
@@ -206,7 +186,6 @@ require_once 'functions.php';
                        rel="noopener noreferrer">
 
                         Learn More
-
                     </a>
 
                 </article>
@@ -214,20 +193,14 @@ require_once 'functions.php';
             <?php } ?>
 
         </section>
-
-
-        <!-- Task 3.1: Beginner Courses using array_filter -->
-
         <section id="beginner">
 
             <h2>Beginner Courses</h2>
-
             <p>These courses are suitable for beginners.</p>
 
             <?php foreach ($beginnerCourses as $course) { ?>
 
                 <article class="card">
-
                     <figure>
 
                         <img src="<?php echo $course['image']; ?>"
@@ -267,9 +240,6 @@ require_once 'functions.php';
 
         </section>
 
-
-        <!-- Task 3.2: Course summaries using array_map -->
-
         <section id="course-summary">
 
             <h2>Course at a Glance</h2>
@@ -289,8 +259,6 @@ require_once 'functions.php';
         </section>
 
 
-        <!-- Task 3.3: Total weeks using array_reduce -->
-
         <section id="total-study">
 
             <h2>Total Study Time</h2>
@@ -301,9 +269,6 @@ require_once 'functions.php';
             </p>
 
         </section>
-
-
-        <!-- Learning Media -->
 
         <section id="media">
 
@@ -358,8 +323,6 @@ require_once 'functions.php';
         </section>
 
 
-        <!-- Resources -->
-
         <section id="resources">
 
             <h2>Useful Learning Resources</h2>
@@ -397,8 +360,6 @@ require_once 'functions.php';
         </section>
 
 
-        <!-- Sidebar -->
-
         <aside id="sidebar">
 
             <h2>Learning Tips</h2>
@@ -425,7 +386,6 @@ require_once 'functions.php';
     </main>
 
 
-    <!-- Footer -->
 
     <footer id="about">
 
