@@ -12,6 +12,7 @@ body {
 }
 
 
+
 header {
     background-color: #172554;
     color: white;
@@ -46,6 +47,7 @@ nav a:hover {
     color: #60a5fa;
 }
 
+
 #welcome {
     background-color: #dbeafe;
     text-align: center;
@@ -77,6 +79,7 @@ nav a:hover {
 }
 
 
+
 main {
     display: grid;
     grid-template-columns: 3fr 1fr;
@@ -101,12 +104,19 @@ main {
     width: 100%;
 }
 
+
+.resource-grid {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
 .card {
     background-color: white;
     padding: 20px;
     border-radius: 10px;
     box-shadow: 0 3px 10px rgba(0,0,0,0.08);
-    flex: 1 1 280px;
 }
 
 .card figure {
@@ -148,6 +158,109 @@ figcaption {
     background-color: #172554;
 }
 
+
+
+.course-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+.course-actions a {
+    display: inline-block;
+    text-decoration: none;
+    padding: 8px 15px;
+    border-radius: 5px;
+    color: white;
+    background-color: #2563eb;
+}
+
+.course-actions a:last-child {
+    background-color: #dc2626;
+}
+
+.course-actions a:hover {
+    opacity: 0.85;
+}
+
+
+
+.search-form {
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 20px 0;
+}
+
+.search-form input,
+.search-form select {
+    padding: 10px;
+    border: 1px solid #cbd5e1;
+    border-radius: 5px;
+    font-size: 15px;
+    font-family: Arial, sans-serif;
+}
+
+.search-form input {
+    flex: 1;
+    min-width: 180px;
+}
+
+.search-form button {
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+.search-form button:hover {
+    background-color: #172554;
+}
+
+.search-form a {
+    padding: 10px;
+    color: #2563eb;
+    text-decoration: none;
+}
+
+.search-form a:hover {
+    text-decoration: underline;
+}
+
+
+.pagination {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 25px 0;
+}
+
+.pagination a {
+    padding: 8px 14px;
+    background-color: white;
+    border: 1px solid #cbd5e1;
+    border-radius: 5px;
+    color: #2563eb;
+    text-decoration: none;
+}
+
+.pagination a:hover {
+    background-color: #dbeafe;
+}
+
+.pagination a.active {
+    background-color: #2563eb;
+    color: white;
+}
+
+
 #media,
 #resources {
     background-color: white;
@@ -172,7 +285,6 @@ figcaption {
     margin-top: 10px;
 }
 
-/* Resources */
 
 #resources ul {
     margin: 15px 0 0 25px;
@@ -181,6 +293,7 @@ figcaption {
 #resources a {
     color: #2563eb;
 }
+
 
 #sidebar {
     grid-column: 2;
@@ -202,6 +315,7 @@ figcaption {
 }
 
 
+
 footer {
     background-color: #172554;
     color: white;
@@ -211,6 +325,86 @@ footer {
 
 footer h2 {
     color: #60a5fa;
+    margin-bottom: 10px;
+}
+
+.add-course-container {
+    max-width: 750px;
+    margin: 40px auto;
+    padding: 30px;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+}
+
+.add-course-container h1 {
+    color: #172554;
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.add-course-form label {
+    display: block;
+    font-weight: bold;
+    color: #172554;
+    margin-bottom: 5px;
+}
+
+.add-course-form input,
+.add-course-form textarea,
+.add-course-form select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 5px;
+    font-family: Arial, sans-serif;
+    font-size: 15px;
+    margin-bottom: 18px;
+}
+
+.add-course-form textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+.add-course-form input:focus,
+.add-course-form textarea:focus,
+.add-course-form select:focus {
+    outline: none;
+    border-color: #2563eb;
+    box-shadow: 0 0 4px rgba(37, 99, 235, 0.3);
+}
+
+.add-course-form button {
+    background-color: #2563eb;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.add-course-form button:hover {
+    background-color: #172554;
+}
+
+.back-link {
+    display: inline-block;
+    margin-top: 20px;
+    color: #2563eb;
+    text-decoration: none;
+}
+
+.back-link:hover {
+    text-decoration: underline;
+}
+
+.form-error {
+    background-color: #fee2e2;
+    color: #991b1b;
+    padding: 10px;
+    border-radius: 5px;
     margin-bottom: 10px;
 }
 
@@ -255,12 +449,31 @@ footer h2 {
         font-size: 25px;
     }
 
+    .resource-grid {
+        grid-template-columns: 1fr;
+    }
+
     .card {
-        flex-basis: 100%;
+        width: 100%;
     }
 
     #sidebar {
         padding: 20px;
+    }
+
+    .add-course-container {
+        margin: 20px 15px;
+        padding: 20px;
+    }
+
+    .search-form {
+        flex-direction: column;
+    }
+
+    .search-form input,
+    .search-form select,
+    .search-form button {
+        width: 100%;
     }
 
 }
